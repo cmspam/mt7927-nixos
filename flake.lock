@@ -3,11 +3,11 @@
     "mediatek-mt7927-dkms": {
       "flake": false,
       "locked": {
-        "lastModified": 1795221816,
-        "narHash": "sha256-sp/T7DMNVt1zC3MS28nl1tMp8e6Yq1RW6/FVAtI/0HU=",
+        "lastModified": 1797877947,
+        "narHash": "sha256-zuvH1bs8ZL3frOEm3+1KFURC8MwquwmPZMPyU+0bo1w=",
         "owner": "jetm",
         "repo": "mediatek-mt7927-dkms",
-        "rev": "6e46c92d0d6aed286c493d69ea6c14bce9b9c11d",
+        "rev": "947f133f739eb177cfa127f8a962e1f1d919100f",
         "type": "github"
       },
       "original": {

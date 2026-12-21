@@ -1,18 +1,17 @@
 {
-  "mt76KVer": "7.3.5",
-  "mt76Hash": "sha256-/XS8p4fXB4ZDtBwUA9Rm4rk5LdX2p8pWATQgejhQvlk=",
+  "mt76KVer": "7.4",
+  "mt76Hash": "sha256-rtoKXWwzS0pGB7WWTVugHdR+Jg78olI8S15EK4oiJdA=",
   "wifiPatches": [
     "mt7927-wifi-01-add-missing-he-ap-phy-capabilities.patch",
     "mt7927-wifi-02-add-starecmuru-tlv-for-ap-mode.patch",
     "mt7927-wifi-03-add-starectxproc-tlv.patch",
     "mt7927-wifi-04-add-sta-fallback-recovery-in-tx-free-pat.patch",
-    "mt7927-wifi-backport-01-mt7921-keep-join-roc-until-authorized.patch",
-    "mt7927-wifi-backport-02-mt7925-keep-join-roc-until-authorized.patch",
     "mt7927-wifi-compat-action-frame-for-pre-7.1-kernels.patch",
     "mt7927-wifi-compat-eml-cap-macros-for-pre-7.2-kernels.patch",
     "mt7927-wifi-compat-kzalloc_flex-for-pre-7.0-kernels.patch",
     "mt7927-wifi-compat-nan-for-pre-7.1-kernels.patch",
-    "mt7927-wifi-compat-regd-obj-aql-for-pre-7.2-kernels.patch"
+    "mt7927-wifi-compat-regd-obj-aql-for-pre-7.2-kernels.patch",
+    "mt7927-wifi-compat-rx-link-sta-for-pre-7.4-kernels.patch"
   ],
   "btPatches": [
     "mt6639-bt-01-add-hp-elitemini-e156-id.patch",
@@ -20,7 +19,6 @@
     "mt6639-bt-compat-for-pre-7.0-kernels.patch",
     "mt6639-bt-compat-for-pre-7.3-kernels.patch",
     "mt6639-bt-compat-linux-6.8.patch",
-    "mt6639-bt-compat-payload-bounds.patch",
     "mt6639-bt-compat-usb-pm.patch",
     "mt6639-bt-compat-wmt-pm.patch",
     "mt6639-bt-compat-zz-diagnostics.patch",
